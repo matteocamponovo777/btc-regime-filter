@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+paper/manuscript.html
+paper/manuscript_filled.md

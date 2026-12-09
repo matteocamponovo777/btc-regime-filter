@@ -1,0 +1,21 @@
+cost_bps,strategy,Sharpe,CAGR,Max drawdown
+0,Regime filter (GMM),0.8220,0.2866,-0.4923
+0,Buy and hold,0.8425,0.3780,-0.7663
+0,200-day MA,0.8795,0.3266,-0.6363
+0,XGBoost classifier,0.7278,0.2571,-0.6539
+0,Trailing stop-loss 10/30,0.8437,0.2179,-0.2685
+10,Regime filter (GMM),0.7943,0.2720,-0.5063
+10,Buy and hold,0.8425,0.3780,-0.7663
+10,200-day MA,0.8594,0.3154,-0.6432
+10,XGBoost classifier,0.6158,0.1924,-0.6615
+10,Trailing stop-loss 10/30,0.8238,0.2111,-0.2715
+25,Regime filter (GMM),0.7527,0.2505,-0.5265
+25,Buy and hold,0.8425,0.3780,-0.7663
+25,200-day MA,0.8293,0.2989,-0.6533
+25,XGBoost classifier,0.4474,0.1014,-0.6864
+25,Trailing stop-loss 10/30,0.7939,0.2011,-0.2759
+50,Regime filter (GMM),0.6834,0.2155,-0.5585
+50,Buy and hold,0.8425,0.3780,-0.7663
+50,200-day MA,0.7790,0.2717,-0.6695
+50,XGBoost classifier,0.1668,-0.0354,-0.7473
+50,Trailing stop-loss 10/30,0.7439,0.1846,-0.2872
